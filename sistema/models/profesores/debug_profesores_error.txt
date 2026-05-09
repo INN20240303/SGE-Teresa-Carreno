@@ -1,0 +1,3 @@
+SQLSTATE[42P01]: Undefined table: 7 ERROR:  no existe la relación «profesor»
+LINE 22:             FROM profesor pr
+                          ^
